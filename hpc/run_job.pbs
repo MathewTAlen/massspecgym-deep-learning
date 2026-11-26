@@ -1,0 +1,24 @@
+#!/bin/bash
+# Example PBS job script (used on the VSC Tier-2 cluster at Ghent University, CPU only).
+# Copy it next to a train.py, adjust the paths, and submit with:  qsub run_job.pbs
+#PBS -N massspecgym
+#PBS -l walltime=72:00:00
+#PBS -l nodes=1:ppn=128
+
+cd $PBS_O_WORKDIR
+
+module purge
+module load PyTorch-Lightning/2.2.1-foss-2023a
+
+# Python environment with massspecgym installed (adjust to your own path)
+source /path/to/venv/bin/activate
+
+# Hugging Face cache used by MassSpecGym to download the dataset
+export HF_HOME=/path/to/hf_cache
+
+export CUDA_VISIBLE_DEVICES=""
+export OMP_NUM_THREADS=16
+export MKL_NUM_THREADS=16
+export OPENBLAS_NUM_THREADS=16
+
+python train.py

@@ -1,0 +1,6 @@
+# Tested with Python 3.11 and PyTorch Lightning 2.2.1 (CPU)
+massspecgym
+torch
+pytorch-lightning==2.2.1
+matplotlib
+jupyter
