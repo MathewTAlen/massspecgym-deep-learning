@@ -6,8 +6,6 @@ CNN and Transformer spectrum encoders, built in PyTorch / PyTorch Lightning, for
 1. **Molecular retrieval**: rank candidate molecules for a tandem mass spectrum.
 2. **Fingerprint prediction**: predict a 4096-bit molecular fingerprint from a spectrum (multi-label classification).
 
-Project for the course *Advanced AI for Bioinformatics* (C004612A, Ghent University, 2025–2026;
-instructors Prof. Willem Waegeman and Prof. Thomas Demeester).
 
 ## Key result
 
